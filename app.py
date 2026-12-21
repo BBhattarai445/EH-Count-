@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 EXCEL_FILE = "counter.xlsx"
-BACKGROUND_IMAGE = "background.jpeg"
+BACKGROUND_IMAGE = "Screenshot 2026-12-21 111753.png"
 
 
 # =========================
